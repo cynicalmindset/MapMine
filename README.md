@@ -1,4 +1,8 @@
-# MapMine
+<p align="center">
+  <img src="assets/splash-logo.png" alt="MapMine logo" width="144" height="144" />
+</p>
+
+<h1 align="center">MapMine</h1>
 
 MapMine is a local-first exploration game for iOS and Android. Start with a fogged map and reveal territory by travelling with foreground tracking enabled. Saved places, journeys, heatmap records, and achievements live in SQLite on your device.
 
